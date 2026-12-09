@@ -5,12 +5,11 @@ Karamanoğlu Mehmetbey Üniversitesi — Veri Bilimi ve Analitiği Bölümü
 
 ## Grup Bilgileri
 
-* **Grup Adı:** `[GRUP ADINIZI YAZINIZ]`
+* **Grup Adı:** Grup-GRASP
 * **Algoritma:** GRASP (Açgözlü Rastgele Uyarlamalı Arama Prosedürü) ve Reaktif GRASP
 * **Grup Üyeleri:**
-  1. `[Öğrenci No 1]` — `[Üye 1 Ad Soyad]`
-  2. `[Öğrenci No 2]` — `[Üye 2 Ad Soyad]`
-  3. `[Öğrenci No 3]` — `[Üye 3 Ad Soyad]`
+  1. 251108029 — Ömer Faruk Gelen
+  2. 251108005 — Eren Alagöz
 
 ---
 
