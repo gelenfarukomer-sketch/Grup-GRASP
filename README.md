@@ -42,7 +42,7 @@ Bu projede TSPLIB kütüphanesindeki 100 şehirli **`kroA100`** Gezgin Satıcı 
 
 ```text
 .
-├── grasp_kroA100_deney.py                  # Ana deney ve 6 grafik üretim kodu (~345 satır)
+├── grasp_kroA100_deney.py.py                  # Ana deney ve 6 grafik üretim kodu (~345 satır)
 ├── GRASP_kroA100_Proje_Raporu_Final.docx   # Proje raporu (Word)
 ├── GRASP_kroA100_Sunum_46_Slayt_Final.pptx         # Proje sunumu (PowerPoint)
 ├── README.md                               # Proje açıklaması ve kullanım kılavuzu
